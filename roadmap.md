@@ -1,0 +1,4 @@
+- [x] Refresh the introduction, skills, education, and work history from the latest CV.
+- [x] Add current projects and verified GitHub links from the profile.
+- [x] Connect the CV download and social profile links.
+- [x] Check page details, metadata, preview rendering, and generated changes.
